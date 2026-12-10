@@ -144,7 +144,7 @@ Narzędzia AI służyły jako wsparcie przy tworzeniu kodu gry.
 
 = Materiały do pobrania
 
-#let download-url = "https://drive.google.com/drive/folders/TODO"
+#let download-url = "https://drive.google.com/drive/folders/1nGTy40FTBnPQG6mtZxGfd5c2rGKta2ym"
 
 Link do pobrania projektu źródłowego (ZIP) i wersji dla systemu Windows (EXE):
 
